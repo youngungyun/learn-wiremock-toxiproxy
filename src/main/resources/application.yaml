@@ -1,0 +1,11 @@
+exchange:
+  base-url: http://localhost:9999
+  api-key: local-key
+
+spring:
+  http:
+    clients:
+      connect-timeout: 1s
+      read-timeout: 1s
+      imperative:
+        factory: simple

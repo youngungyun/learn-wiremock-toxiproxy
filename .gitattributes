@@ -1,0 +1,25 @@
+# Normalize line endings: LF in the repo, auto-convert on checkout
+* text=auto eol=lf
+
+# Windows scripts need CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Unix scripts need LF
+gradlew text eol=lf
+*.sh text eol=lf
+
+# Binary files
+*.jar binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.zip binary
+*.gz binary
+
+# Hide generated/wrapper files from diffs & language stats
+gradle/wrapper/gradle-wrapper.jar linguist-generated
+gradlew linguist-generated
+gradlew.bat linguist-generated
